@@ -1,0 +1,107 @@
+# This is a sample .gitignore file.
+# Lines starting with # are comments.
+#
+# Add files or directories you want Git to intentionally ignore.
+#
+# DO NOT add sensitive files like API keys or passwords here.
+# Use a .env file for that, and add .env to this gitignore.
+
+# --- System Files ---
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# --- Common Files ---
+# Ignore log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Ignore environment variables files
+.env
+.env.local
+.env.*.local
+
+# Ignore build output directories
+/build/
+/dist/
+/out/
+
+# Ignore temporary files
+*.tmp
+*.swp
+*.swo
+
+# --- IDE & Editor Configs ---
+# Ignore configs for various editors
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.sublime-workspace
+*.sublime-project
+
+# --- Node.js / MERN Stack ---
+# Ignore node modules and lock files (if managed differently)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Next.js specific
+.next/
+out/
+
+# --- Python ---
+# Ignore virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Ignore Python compiled files and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore package distribution folders
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Ignore Jupyter notebooks checkpoints
+.ipynb_checkpoints
+
+# --- Unity / Game Dev ---
+# Ignore Unity-generated files and folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Ignore Visual Studio files
+.vs/
+*.sln
+*.csproj
+*.unityproj
+*.suo
+*.user
+*.userprefs
+
+# --- OpenGL / C++ ---
+# Ignore compiled object files and executables
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
